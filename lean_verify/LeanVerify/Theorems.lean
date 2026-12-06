@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms corvus_black_box_flight_recorder_reentrancy_blocked
+#print axioms corvus_black_box_flight_recorder_underpaid_rejected
+#print axioms corvus_black_box_flight_recorder_zero_owner_rejected
+#print axioms corvus_black_box_flight_recorder_mint_preserves_cap
+#print axioms corvus_black_box_flight_recorder_mint_conserves_supply_diff
+end LeanVerify
